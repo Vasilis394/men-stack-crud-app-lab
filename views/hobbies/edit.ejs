@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="/hobbies">Back to hobbies</a>
+
+    <h1>Edit <%= hobby.name %></h1>
+  <form action="/hobbies/<%=hobby._id%>?_method=PUT" method="POST"></form>
+
+    <label for="name">Name:</label>
+    <input type="text" name="name" id="name" />
+
+    <label for="isFun">Fun?</label>
+    <input type="checkbox" name="isFun" id="isFun" />
+
+    <label for="isDangerous">Dangerous?</label>
+    <input type="checkbox" name="isDangerous" id="isDangerous" />
+    
+    <button type="submit">Update the hobby</button>
+  </form>
+</body>
+</html>

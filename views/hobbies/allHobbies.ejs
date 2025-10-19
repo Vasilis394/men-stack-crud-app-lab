@@ -1,0 +1,24 @@
+<!-- views/fruits/index.ejs -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hobbies</title>
+  </head>
+  <body>
+    
+<a href="/hobbies/new">Add a new hobby</a>
+<a href="/"> Main page</a>
+
+    <h1>All Hobbies</h1>
+    <ul>
+    <% hobbies.forEach(hobby => { %>
+      <li>
+        <a href="/hobbies/<%= hobby._id %>"> <%= hobby.name %> </a>
+      </li>
+    <% }); %>
+  </ul>
+  </body>
+</html>
